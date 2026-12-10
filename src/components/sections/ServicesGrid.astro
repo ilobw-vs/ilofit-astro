@@ -11,32 +11,43 @@ const c = {
       location: 'Boost / Asiakkaan tiloissa',
       description: 'Räätälöity treeniohjelma, ruokavaliosuunnitelma ja valmentajan tuki koko matkan – kun haluat pysyviä tuloksia.',
       href: '/palvelut/yksilovalmennus-asiakkaan-tiloissa#hinnat',
-      // Ei price_exact: ylimääräiset valmennustapaamiset nostavat kuukausihintaa,
-      // joten kortti näyttää "alkaen 95 €/kk".
-      price: '95 €/kk',
+      // Ei price_exact: hinta riippuu tapaamisten määrästä (1–4/kk),
+      // joten kortti näyttää "alkaen 80 €/kk".
+      price: '80 €/kk',
       vat_needed: true,
       cta: 'Hinnat ja sisältö',
     },
     {
       label: 'IloFit Kickstart',
       location: 'Boost / Asiakkaan tiloissa',
-      description: 'Viisi valmennustapaamista enintään kahden kuukauden aikana. Opit oikeat tekniikat sekä saat oman treeniohjelman ja ruokavaliosuunnitelman.',
+      description: 'Viisi valmennustapaamista enintään kahden kuukauden aikana. Opit oikeat tekniikat ja saat oman treeniohjelman.',
       href: '/palvelut/kickstart#hinnat',
       price: '395 €',
       price_exact: true,
       vat_needed: true,
       cta: 'Hinnat ja sisältö',
     },
+    // KESKENERÄINEN: tarkemmat tiedot tulossa. Linkittää toistaiseksi
+    // yhteydenottoon, koska omaa sivua ei vielä ole — kun sivu tehdään,
+    // vaihda href ja lisää sille ikoni iconMapiin.
     {
-      label: 'IloFit valmennustapaaminen',
-      location: 'Boost / Asiakkaan tiloissa',
-      description: 'Yksittäinen ohjattu treeni ilman sitoutumista. Tulen luoksesi – kotiin, työpaikalle tai ulkokuntosalille.',
-      href: '/palvelut/yksilovalmennus-valmennustapaaminen#hinnat',
-      price: '85 €/kerta',
-      price_exact: true,
-      vat_needed: true,
-      cta: 'Hinnat ja sisältö',
+      label: 'Padel Tutuksi -valmennus',
+      description: 'Lisätiedot tulossa pian.',
+      href: '/yhteystiedot',
+      cta: 'Kysy lisää',
     },
+    // Poistettu etusivulta. Sivu /palvelut/yksilovalmennus-valmennustapaaminen
+    // on yhä olemassa ja linkitetty valikosta ja footerista, vain kortti on poissa.
+    // {
+    //   label: 'IloFit valmennustapaaminen',
+    //   location: 'Boost / Asiakkaan tiloissa',
+    //   description: 'Yksittäinen ohjattu treeni ilman sitoutumista. Tulen luoksesi – kotiin, työpaikalle tai ulkokuntosalille.',
+    //   href: '/palvelut/yksilovalmennus-valmennustapaaminen#hinnat',
+    //   price: '80 €/kerta',
+    //   price_exact: true,
+    //   vat_needed: true,
+    //   cta: 'Hinnat ja sisältö',
+    // },
     // Väliaikaisesti piilotettu sivuston uudistuksen ajaksi. Sivu
     // /palvelut/yksilovalmennus on yhä olemassa, vain kortti on poissa.
     // {
