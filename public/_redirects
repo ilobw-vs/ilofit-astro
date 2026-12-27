@@ -8,3 +8,7 @@ https://www.ilofit.com/* https://ilofit.com/:splat 301!
 # more specific first, so /palvelut never shadows a child path
 /palvelut/verkkovalmennus   /palvelut/treeniohjelma   301
 /palvelut                   /#palvelut_taulukko       301
+
+# Gym coaching page removed (2026-12-27). Matches with and without the
+# final slash; the longer /palvelut/yksilovalmennus-… addresses are unaffected.
+/palvelut/yksilovalmennus   /palvelut/yksilovalmennus-asiakkaan-tiloissa/   301
