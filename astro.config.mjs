@@ -8,7 +8,7 @@ export default defineConfig({
     sitemap({
       // Utility form — reachable from /yhteystiedot and /palvelut/treeniohjelma,
       // but not a page anyone should land on from search. Also carries noindex.
-      filter: (page) => !page.includes('/taustatietolomake') && !page.includes('/mockup-'),
+      filter: (page) => !page.includes('/taustatietolomake') && !page.includes('/mockup-') && !page.includes('/404'),
     }),
   ],
   output: 'static',

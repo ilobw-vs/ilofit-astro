@@ -1,0 +1,21 @@
+---
+/* Netlify serves the built 404.html, with a 404 status, for any address that
+   matches no page or redirect. */
+import PageLayout from '../layouts/PageLayout.astro';
+import Button from '../components/ui/Button.astro';
+---
+
+<PageLayout title="Sivua ei löytynyt | IloFit" description="Etsimääsi sivua ei ole tai se on siirretty." noindex>
+
+  <section class="bg-off-white pt-36 pb-32">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <h1 class="font-display text-5xl font-semibold text-charcoal sm:text-6xl mb-6">Sivua ei löytynyt</h1>
+      <p class="text-xl text-charcoal-mid max-w-xl mb-10">Etsimääsi sivua ei ole tai se on siirretty.</p>
+      <div class="flex flex-wrap items-center gap-x-8 gap-y-6">
+        <Button href="/" size="lg">Siirry etusivulle</Button>
+        <a href="/yhteystiedot/" class="text-base font-medium text-pink-dark underline underline-offset-2 transition-colors hover:text-charcoal">Ota yhteyttä</a>
+      </div>
+    </div>
+  </section>
+
+</PageLayout>
