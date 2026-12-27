@@ -1,0 +1,35 @@
+---
+import SectionHeader from '../ui/SectionHeader.astro';
+
+/* Prices and terms here repeat the service pages and ServicesGrid — update
+   them together. */
+const heading = 'Personal trainer Turussa – näin pääset alkuun';
+
+const card = 'rounded-xl border border-soft-border bg-off-white p-7 shadow-warm';
+const title = 'font-display text-2xl font-semibold text-charcoal mb-3';
+const text = 'text-base text-charcoal-mid leading-relaxed';
+const link = 'font-medium text-pink-dark underline underline-offset-2 transition-colors hover:text-charcoal';
+---
+
+<section class="bg-white py-24 lg:py-32">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <SectionHeader heading={heading} centered />
+    </div>
+
+    <div class="grid grid-cols-1 gap-6 lg:grid-cols-3">
+      <div class={card}>
+        <h3 class={title}>Missä treenaamme?</h3>
+        <p class={text}>Valmennan Turussa ja lähialueilla. Voimme treenata Boostissa, kotonasi, työpaikallasi tai ulkokuntosalilla.</p>
+      </div>
+      <div class={card}>
+        <h3 class={title}>Mitä personal trainer maksaa?</h3>
+        <p class={text}><a href="/palvelut/yksilovalmennus-valmennustapaaminen/" class={link}>Yksittäinen PT-tapaaminen</a> maksaa 80&nbsp;€. <a href="/palvelut/yksilovalmennus-asiakkaan-tiloissa/" class={link}>Kuukausivalmennus</a> alkaa 80 eurosta kuukaudessa, ja sen vähimmäiskesto on 3&nbsp;kuukautta. Viiden tapaamisen <a href="/palvelut/kickstart/" class={link}>Kickstart</a> maksaa 395&nbsp;€. Hinnat sisältävät alv:n.</p>
+      </div>
+      <div class={card}>
+        <h3 class={title}>Miten aloitan?</h3>
+        <p class={text}><a href="/yhteystiedot/" class={link}>Varaa ilmainen konsultaatio</a>. Käymme läpi tavoitteesi ja lähtötilanteesi, etkä sitoudu vielä mihinkään.</p>
+      </div>
+    </div>
+  </div>
+</section>
