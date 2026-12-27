@@ -76,7 +76,7 @@ const extraSvg = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class:list={['grid grid-cols-1 gap-12 items-center', c.hero_image && 'lg:grid-cols-2']}>
         <div>
-          <a href="/palvelut/treenimatkat" class="inline-flex items-center gap-1 text-xs font-medium uppercase tracking-widest text-pink-dark mb-3 transition-colors hover:text-charcoal">
+          <a href="/palvelut/treenimatkat/" class="inline-flex items-center gap-1 text-xs font-medium uppercase tracking-widest text-pink-dark mb-3 transition-colors hover:text-charcoal">
             ← {c.hero_eyebrow}
           </a>
           {/* Makes it unmistakable that this trip has already run */}
@@ -88,7 +88,7 @@ const extraSvg = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
           <h1 class="font-display text-4xl font-semibold text-charcoal sm:text-5xl mb-6 leading-tight">{c.hero_heading}</h1>
           <p class="text-xl text-charcoal-mid max-w-xl leading-relaxed mb-8">{c.hero_text}</p>
           <div class="flex flex-wrap items-center gap-4">
-            <Button href="/yhteystiedot?palvelu=treenimatkat" size="lg">{c.hero_cta}</Button>
+            <Button href="/yhteystiedot/?palvelu=treenimatkat" size="lg">{c.hero_cta}</Button>
             {!c.hero_image && (
               <span class="inline-flex items-center gap-2 rounded-full border border-soft-border bg-white px-4 py-2 text-sm text-charcoal-mid">
                 Kohde: <span class="font-display font-semibold text-charcoal">Sivota, Kreikka 🇬🇷</span>
@@ -147,7 +147,7 @@ const extraSvg = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
           </div>
 
           <div class="mt-8">
-            <Button href="/yhteystiedot?palvelu=treenimatkat" class="w-full justify-center">{c.hero_cta}</Button>
+            <Button href="/yhteystiedot/?palvelu=treenimatkat" class="w-full justify-center">{c.hero_cta}</Button>
           </div>
         </div>
 
@@ -230,7 +230,7 @@ const extraSvg = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
       <p class="text-charcoal-mid mb-8">
         Sähköposti: <a href={`mailto:${c.cta_email}`} class="text-pink-dark hover:underline">{c.cta_email}</a>
       </p>
-      <Button href="/palvelut/treenimatkat" size="lg">{c.cta_button}</Button>
+      <Button href="/palvelut/treenimatkat/" size="lg">{c.cta_button}</Button>
     </div>
   </section>
 
