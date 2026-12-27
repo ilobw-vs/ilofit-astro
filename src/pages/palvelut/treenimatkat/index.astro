@@ -12,7 +12,8 @@ import Button from '../../../components/ui/Button.astro';
 const c = {
   hero_eyebrow: 'Treenimatkat',
   hero_status: 'Ilmoittautuminen auki',
-  hero_heading: 'Treenimatka Sivotaan 10.–17.5.2027',
+  hero_heading: 'Treenimatka Sivotaan',
+  hero_dates: '10.–17.5.2027', // Osa pääotsikkoa, pysyy yhdellä rivillä
   hero_text: 'Lähde viettämään aktiivista treeni- ja hyvinvointilomaa upeaan Kreikan Sivotaan toukokuussa 2027. Pieni satamakaupunki Kreikan mantereella vehreiden vuorien ja kristallinkirkkaan meren ympäröimänä sopii niille, jotka haluavat lomaltaan muutakin kuin aurinkoa ja uimista.',
   hero_text2: 'Luvassa on sopivasti treeniä sekä rentoutumista, maukasta ja terveellistä Välimeren keittiön ruokaa sekä paljon erilaisia aktiviteetteja unohtamatta omaa aikaa esim. altaalla löhöillen tai retkeillen.',
   hero_cta: 'Ilmoittaudu matkalle',
@@ -117,7 +118,7 @@ const extraSvg = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" st
               {c.hero_status}
             </span>
           </p>
-          <h1 class="font-display text-4xl font-semibold text-charcoal sm:text-5xl mb-6 leading-tight">{c.hero_heading}</h1>
+          <h1 class="font-display text-4xl font-semibold text-charcoal sm:text-5xl mb-6 leading-tight">{c.hero_heading} <span class="whitespace-nowrap">{c.hero_dates}</span></h1>
           <p class="text-xl text-charcoal-mid max-w-xl leading-relaxed mb-6">{c.hero_text}</p>
           {/* Toinen kappale astetta pienempi: ensimmäinen on kutsu, tämä kertoo mitä viikko pitää sisällään */}
           <p class="text-lg text-charcoal-mid max-w-xl leading-relaxed mb-8">{c.hero_text2}</p>
